@@ -1,0 +1,8 @@
+{
+  "name": "Screen Time Rules Poster Maker",
+  "description": "Customize and print 100% vector Screen Time Rules & Daily Habit Checklist posters with video game controller artwork in US Letter and A4 formats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
