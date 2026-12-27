@@ -1,3 +1,4 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
 # Screen Time Rules Poster Maker
 
 Create a personalized, print-ready Screen Time Rules and Daily Habit Checklist poster in minutes—right from your browser with no design software required. **Screen Time Rules Poster Maker** pairs playful vector video game controller, tablet, and clapperboard artwork with customizable morning habits, a visual YES / NO time-gate flow, bonus screen-time activities, and a weekly star goal tracker, exporting as a razor-sharp 100% vector PDF in US Letter or A4.
